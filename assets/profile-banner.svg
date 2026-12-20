@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1"><stop stop-color="#0f172a"/><stop offset="1" stop-color="#1d4ed8"/></linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+  <circle cx="1010" cy="80" r="150" fill="#38bdf8" opacity=".12"/>
+  <circle cx="1120" cy="230" r="110" fill="#a78bfa" opacity=".14"/>
+  <text x="70" y="125" fill="#fff" font-family="Segoe UI,Arial,sans-serif" font-size="54" font-weight="700">A ROOP KUMAR</text>
+  <text x="72" y="175" fill="#dbeafe" font-family="Segoe UI,Arial,sans-serif" font-size="24">Backend Developer • Java &amp; Spring Boot • Full-Stack Builder</text>
+  <text x="72" y="220" fill="#93c5fd" font-family="Consolas,monospace" font-size="18">building reliable systems • APIs • real-time applications</text>
+</svg>
