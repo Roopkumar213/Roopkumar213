@@ -1,30 +1,112 @@
-<h1 align="center">Hi 👋, I'm A ROOP KUMAR</h1>
-<h3 align="center">A passionate Backend developer from India</h3>
+<!-- PROFILE README -->
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=roopkumar213&label=Profile%20views&color=0e75b6&style=flat" alt="roopkumar213" /> </p>
+<h1 align="center">Hi, I'm A Roop Kumar <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"></h1>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=roopkumar213" alt="roopkumar213" /></a> </p>
+<h3 align="center">Backend Developer | Java & Spring Boot | Full-Stack Builder</h3>
 
-<p align="left"> <a href="https://twitter.com/roopkumar" target="blank"><img src="https://img.shields.io/twitter/follow/roopkumar?logo=twitter&style=for-the-badge" alt="roopkumar" /></a> </p>
-
-- 📫 How to reach me **roopkumar3244@gmail.com**
-
-### Blogs posts
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://dev.to/roopkumar213.dev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="roopkumar213.dev" height="30" width="40" /></a>
-<a href="https://twitter.com/roopkumar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="roopkumar" height="30" width="40" /></a>
+<p align="center">
+  <a href="mailto:roopkumar3244@gmail.com">Email</a> •
+  <a href="https://github.com/Roopkumar213">GitHub</a> •
+  <a href="https://twitter.com/roopkumar">Twitter</a> •
+  <a href="https://dev.to/roopkumar213.dev">Dev.to</a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Roopkumar213&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views">
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=roopkumar213&show_icons=true&locale=en&layout=compact" alt="roopkumar213" /></p>
+I build reliable backend systems and complete web applications with Java, Spring Boot, Python, and modern frontend technologies. My work spans real-time systems, AI integrations, REST APIs, databases, and mobile-friendly interfaces.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=roopkumar213&show_icons=true&locale=en" alt="roopkumar213" /></p>
+## Featured Projects
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=roopkumar213&" alt="roopkumar213" /></p>
+<table>
+<tr>
+<td width="50%" valign="top">
 
+### <a href="https://github.com/Roopkumar213/DukaanSaathi">DukaanSaathi</a>
+
+A voice-first AI operations assistant for Indian kirana stores, supporting multilingual conversations, inventory, digital khata, billing, and UPI payment verification.
+
+`Java 21` · `Spring Boot` · `React 19` · `Gemini Live` · `WebSocket`
+
+<a href="https://github.com/Roopkumar213/DukaanSaathi">Source</a>
+
+</td>
+<td width="50%" valign="top">
+
+### <a href="https://github.com/Roopkumar213/Kec-Bus-Connect-Frontend">KEC BusConnect</a>
+
+A real-time college bus tracking platform with live GPS, driver and student portals, route details, boarding check-in, and an admin fleet console.
+
+`Java` · `Spring Boot` · `MongoDB` · `React` · `STOMP` · `Leaflet`
+
+<a href="https://github.com/Roopkumar213/Kec-Bus-Connect-Frontend">Frontend</a> · <a href="https://github.com/Roopkumar213/Kec-Bus-Connect-Backend">Backend</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### <a href="https://github.com/Roopkumar213/IdGuardAI">IdGuardAI</a>
+
+An identity-document analysis platform with a Spring Boot backend, React frontend, and a Python AI service for automated processing workflows.
+
+`Java` · `Spring Boot` · `React` · `Python` · `REST APIs`
+
+<a href="https://github.com/Roopkumar213/IdGuardAI">Source</a>
+
+</td>
+<td width="50%" valign="top">
+
+### <a href="https://github.com/Roopkumar213/track_down">Interactive Telemetry Platform</a>
+
+A Flask and Telegram-based interactive experience platform featuring games, live sessions, location and hardware telemetry, and secure media handling.
+
+`Python` · `Flask` · `Telegram Bot` · `JavaScript` · `HTML/CSS`
+
+<a href="https://github.com/Roopkumar213/track_down">Source</a>
+
+</td>
+</tr>
+</table>
+
+## Technical Stack
+
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | Java, Python, JavaScript, SQL |
+| **Backend** | Spring Boot, Spring Data JPA/MongoDB, Flask, REST APIs, JWT |
+| **Frontend** | React, Vite, JavaScript, HTML, CSS |
+| **Databases** | MySQL, MongoDB |
+| **Real-Time** | WebSocket, STOMP |
+| **DevOps & Tools** | Docker, Git, GitHub, Maven, Linux, AWS |
+| **AI & APIs** | Gemini, Telegram Bot API, OpenStreetMap/Nominatim |
+| **Testing & QA** | JUnit, Selenium, automated Python tests |
+
+## What I'm Working On
+
+- Building multilingual and voice-driven AI applications
+- Designing secure, scalable Spring Boot services
+- Implementing real-time tracking and WebSocket systems
+- Practising data structures and algorithms in Java
+
+## GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Roopkumar213&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Roopkumar213&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Roopkumar213&theme=tokyonight&hide_border=true" alt="GitHub streak">
+</p>
+
+## Let's Connect
+
+I'm open to backend development, full-stack, and AI application opportunities.
+
+<p align="center">
+  <a href="mailto:roopkumar3244@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://twitter.com/roopkumar"><img alt="Twitter" src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=x&logoColor=white"></a>
+  <a href="https://dev.to/roopkumar213.dev"><img alt="Dev.to" src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white"></a>
+</p>
