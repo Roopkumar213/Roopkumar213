@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <rect width="640" height="360" rx="18" fill="#fff7ed"/><rect x="40" y="42" width="560" height="276" rx="14" fill="#fff" stroke="#fb923c" stroke-width="3"/>
+  <rect x="40" y="42" width="560" height="58" rx="14" fill="#ea580c"/><text x="70" y="79" fill="#fff" font-family="Segoe UI,Arial" font-size="24" font-weight="700">DukaanSaathi</text>
+  <circle cx="125" y="130" r="36" fill="#fed7aa"/><text x="125" y="170" fill="#9a3412" font-family="Segoe UI,Arial" font-size="18" font-weight="700" text-anchor="middle">Voice</text>
+  <rect x="180" y="118" width="380" height="54" rx="27" fill="#ffedd5"/><text x="370" y="151" fill="#9a3412" font-family="Segoe UI,Arial" font-size="18" text-anchor="middle">“Add 2 kg rice for Ramesh”</text>
+  <rect x="180" y="194" width="380" height="86" rx="12" fill="#fff7ed" stroke="#fdba74"/><text x="205" y="224" fill="#7c2d12" font-family="Segoe UI,Arial" font-size="16" font-weight="700">Transaction Confirmed</text><text x="205" y="252" fill="#9a3412" font-family="Segoe UI,Arial" font-size="15">Inventory • Digital Khata • UPI</text>
+</svg>
