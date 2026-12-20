@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <rect width="640" height="360" rx="18" fill="#f5f3ff"/><rect x="40" y="42" width="560" height="276" rx="14" fill="#fff" stroke="#a78bfa" stroke-width="3"/>
+  <rect x="40" y="42" width="560" height="58" rx="14" fill="#7c3aed"/><text x="70" y="79" fill="#fff" font-family="Segoe UI,Arial" font-size="24" font-weight="700">Interactive Telemetry</text>
+  <rect x="78" y="128" width="150" height="74" rx="10" fill="#ede9fe"/><text x="153" y="158" fill="#5b21b6" font-family="Segoe UI,Arial" font-size="15" text-anchor="middle">Telegram</text><text x="153" y="185" fill="#7c3aed" font-family="Segoe UI,Arial" font-size="20" font-weight="700" text-anchor="middle">Session</text>
+  <rect x="245" y="128" width="150" height="74" rx="10" fill="#ede9fe"/><text x="320" y="158" fill="#5b21b6" font-family="Segoe UI,Arial" font-size="15" text-anchor="middle">Interactive</text><text x="320" y="185" fill="#7c3aed" font-family="Segoe UI,Arial" font-size="20" font-weight="700" text-anchor="middle">Games</text>
+  <rect x="412" y="128" width="150" height="74" rx="10" fill="#ede9fe"/><text x="487" y="158" fill="#5b21b6" font-family="Segoe UI,Arial" font-size="15" text-anchor="middle">Device</text><text x="487" y="185" fill="#7c3aed" font-family="Segoe UI,Arial" font-size="20" font-weight="700" text-anchor="middle">Telemetry</text>
+  <path d="M100 270 L180 240 L260 255 L340 220 L420 248 L520 210" fill="none" stroke="#8b5cf6" stroke-width="5"/><circle cx="520" cy="210" r="7" fill="#7c3aed"/>
+</svg>
