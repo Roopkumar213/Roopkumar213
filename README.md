@@ -1,5 +1,9 @@
 <!-- PROFILE README -->
 
+<p align="center">
+  <img width="100%" src="assets/profile-banner.svg" alt="A Roop Kumar - Backend Developer">
+</p>
+
 <h1 align="center">Hi, I'm A Roop Kumar <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"></h1>
 
 <h3 align="center">Backend Developer | Java & Spring Boot | Full-Stack Builder</h3>
@@ -23,6 +27,8 @@ I build reliable backend systems and complete web applications with Java, Spring
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://github.com/Roopkumar213/DukaanSaathi"><img width="100%" src="assets/dukaan-saathi.svg" alt="DukaanSaathi project cover"></a>
+
 ### <a href="https://github.com/Roopkumar213/DukaanSaathi">DukaanSaathi</a>
 
 A voice-first AI operations assistant for Indian kirana stores, supporting multilingual conversations, inventory, digital khata, billing, and UPI payment verification.
@@ -33,6 +39,8 @@ A voice-first AI operations assistant for Indian kirana stores, supporting multi
 
 </td>
 <td width="50%" valign="top">
+
+<a href="https://github.com/Roopkumar213/Kec-Bus-Connect-Frontend"><img width="100%" src="assets/kec-bus.svg" alt="KEC BusConnect project cover"></a>
 
 ### <a href="https://github.com/Roopkumar213/Kec-Bus-Connect-Frontend">KEC BusConnect</a>
 
@@ -47,6 +55,8 @@ A real-time college bus tracking platform with live GPS, driver and student port
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://github.com/Roopkumar213/IdGuardAI"><img width="100%" src="assets/idguard-ai.svg" alt="IdGuardAI project cover"></a>
+
 ### <a href="https://github.com/Roopkumar213/IdGuardAI">IdGuardAI</a>
 
 An identity-document analysis platform with a Spring Boot backend, React frontend, and a Python AI service for automated processing workflows.
@@ -57,6 +67,8 @@ An identity-document analysis platform with a Spring Boot backend, React fronten
 
 </td>
 <td width="50%" valign="top">
+
+<a href="https://github.com/Roopkumar213/track_down"><img width="100%" src="assets/telemetry-platform.svg" alt="Interactive Telemetry Platform project cover"></a>
 
 ### <a href="https://github.com/Roopkumar213/track_down">Interactive Telemetry Platform</a>
 
